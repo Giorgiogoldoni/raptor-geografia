@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'raptor_audit_snapshot.py'
+      - 'raptor_forward_audit.py'
       - 'raptor_geografia.py'
       - '.github/workflows/update.yml'
   schedule:
@@ -35,7 +36,7 @@ jobs:
       - name: Archive immutable signal snapshot
         run: python raptor_audit_snapshot.py
 
-      - name: Commit & push
+      - name: Calculate forward returns\n        run: python raptor_forward_audit.py\n\n      - name: Commit & push
         run: |
           git config user.name  "raptor-bot"
           git config user.email "raptor-bot@users.noreply.github.com"
