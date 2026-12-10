@@ -36,7 +36,10 @@ jobs:
       - name: Archive immutable signal snapshot
         run: python raptor_audit_snapshot.py
 
-      - name: Calculate forward returns\n        run: python raptor_forward_audit.py\n\n      - name: Commit & push
+      - name: Calculate forward returns
+        run: python raptor_forward_audit.py
+
+      - name: Commit & push
         run: |
           git config user.name  "raptor-bot"
           git config user.email "raptor-bot@users.noreply.github.com"
