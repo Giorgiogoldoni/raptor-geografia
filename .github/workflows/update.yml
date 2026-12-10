@@ -1,6 +1,11 @@
 name: RAPTOR GEOGRAFIA — Update
 
 on:
+  push:
+    paths:
+      - 'raptor_audit_snapshot.py'
+      - 'raptor_geografia.py'
+      - '.github/workflows/update.yml'
   schedule:
     - cron: '0 8 * * 1-5'    # 10:00 CET
     - cron: '0 10 * * 1-5'   # 12:00 CET
