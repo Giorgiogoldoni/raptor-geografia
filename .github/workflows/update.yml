@@ -27,7 +27,11 @@ jobs:
       - name: Run RAPTOR GEOGRAFIA v6
         run: python raptor_geografia.py
 
-      - name: Archive immutable signal snapshot\n        run: python raptor_audit_snapshot.py\n\n      - name: Commit & push\n        run: |
+      - name: Archive immutable signal snapshot
+        run: python raptor_audit_snapshot.py
+
+      - name: Commit & push
+        run: |
           git config user.name  "raptor-bot"
           git config user.email "raptor-bot@users.noreply.github.com"
           git add geografia.json data/charts/ data/signals/ data/audit/
