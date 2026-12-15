@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T05:44:00.778187+01:00",
-  "updated_display": "15/12/2026 05:44 CET",
+  "updated_at": "2026-12-15T08:10:22.414210+01:00",
+  "updated_display": "15/12/2026 08:10 CET",
   "vix": 24.61,
   "vix_regime": "RIDOTTO",
   "paesi": {
@@ -60,7 +60,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SAUDI.MI",
@@ -117,7 +117,7 @@
           "desc": "Rialzo in corso"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "FLXI.MI",
@@ -174,7 +174,7 @@
           "desc": "Rialzo in corso"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "C40.PA",
@@ -233,7 +233,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IS3U.DE",
@@ -293,7 +293,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SRSA.MI",
@@ -351,7 +351,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WRTY.MI",
@@ -410,7 +410,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "AUHEUA.MI",
@@ -469,7 +469,7 @@
           "desc": "Rialzo in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "HSTE.MI",
@@ -527,7 +527,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "LCCN.MI",
@@ -585,7 +585,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XSMI.MI",
@@ -645,7 +645,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CN1.PA",
@@ -705,7 +705,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "UKE.MI",
@@ -764,7 +764,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "DJE.PA",
@@ -824,7 +824,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SVE.MI",
@@ -883,7 +883,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "MCHN.MI",
@@ -941,7 +941,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XCS4.DE",
@@ -999,7 +999,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XCHA.DE",
@@ -1057,7 +1057,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XFVT.DE",
@@ -1116,7 +1116,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "D5BI.DE",
@@ -1176,7 +1176,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SP1E.MI",
@@ -1236,7 +1236,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SAUS.MI",
@@ -1296,7 +1296,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IAEX.AS",
@@ -1356,7 +1356,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "INDO.PA",
@@ -1416,7 +1416,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XCS3.DE",
@@ -1476,7 +1476,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IBZL.MI",
@@ -1535,7 +1535,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CSMIB.MI",
@@ -1595,7 +1595,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IMIB.MI",
@@ -1655,7 +1655,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XESD.DE",
@@ -1715,7 +1715,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "EXS1.DE",
@@ -1775,7 +1775,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XBAS.DE",
@@ -1835,7 +1835,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "FMI.MI",
@@ -1895,7 +1895,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SPXE.MI",
@@ -1955,7 +1955,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "LGUS.MI",
@@ -2015,7 +2015,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "VJPE.MI",
@@ -2075,7 +2075,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WRD.PA",
@@ -2135,7 +2135,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WMIB.MI",
@@ -2195,7 +2195,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "TUR.PA",
@@ -2255,7 +2255,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WS5X.MI",
@@ -2315,7 +2315,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WNAS.MI",
@@ -2375,7 +2375,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WSPX.MI",
@@ -2435,7 +2435,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SPY5.MI",
@@ -2495,7 +2495,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "VUSA.MI",
@@ -2555,7 +2555,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CSNDX.MI",
@@ -2615,7 +2615,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WSPE.MI",
@@ -2674,7 +2674,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "QTOP.MI",
@@ -2733,7 +2733,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "LEER.DE",
@@ -2793,7 +2793,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "EST.MI",
@@ -2852,7 +2852,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SPXJ.MI",
@@ -2912,7 +2912,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "FLXU.MI",
@@ -2971,7 +2971,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "FLXT.MI",
@@ -3031,7 +3031,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       }
     ],
     "watchlist": []
@@ -3096,7 +3096,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SXRU.DE",
@@ -3156,7 +3156,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "MEUD.PA",
@@ -3216,7 +3216,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IQQ9.DE",
@@ -3274,7 +3274,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CSCA.MI",
@@ -3334,7 +3334,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IAPD.MI",
@@ -3394,7 +3394,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "XDEE.DE",
@@ -3454,7 +3454,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "LAFRI.MI",
@@ -3511,7 +3511,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "WATCH",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CSPXJ.MI",
@@ -3571,7 +3571,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SJPA.MI",
@@ -3631,7 +3631,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "LTAM.MI",
@@ -3690,7 +3690,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "NTSG.MI",
@@ -3750,7 +3750,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "ALAT.MI",
@@ -3809,7 +3809,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IUSE.MI",
@@ -3869,7 +3869,7 @@
           "desc": "Ribasso in corso"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IJPE.MI",
@@ -3929,7 +3929,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WWRD.MI",
@@ -3989,7 +3989,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WS5X.MI",
@@ -4049,7 +4049,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IWDE.MI",
@@ -4109,7 +4109,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CAHEUA.MI",
@@ -4168,7 +4168,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "JRGE.MI",
@@ -4228,7 +4228,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "ISAC.MI",
@@ -4288,7 +4288,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WNAS.MI",
@@ -4348,7 +4348,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "SEMA.MI",
@@ -4407,7 +4407,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "WSPE.MI",
@@ -4466,7 +4466,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "EST.MI",
@@ -4525,7 +4525,7 @@
           "desc": "Zona grigia"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "NTSX.MI",
@@ -4585,7 +4585,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "NQSE.DE",
@@ -4645,7 +4645,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "CSEMAS.MI",
@@ -4705,7 +4705,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       },
       {
         "ticker": "IQQF.DE",
@@ -4765,7 +4765,7 @@
           "desc": "Senza direzione"
         },
         "buy_level": "SELL",
-        "level_ts": "2026-12-15 05:44 CET"
+        "level_ts": "2026-12-15 08:10 CET"
       }
     ],
     "watchlist": []
