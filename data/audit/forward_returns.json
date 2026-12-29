@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:38:09.490601+00:00",
+  "generated_at": "2026-12-29T20:59:35.303359+00:00",
   "method": "Snapshot price as entry; close-to-close forward returns after 5/20/60 chart sessions; no transaction costs; incomplete horizons excluded.",
   "events": [
     {
@@ -68510,6 +68510,1371 @@
     {
       "snapshot_date": "2026-12-29",
       "generated_at": "2026-12-29T18:37:54.903970+01:00",
+      "ticker": "XSMI.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 168.84,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "ALAT.MI",
+      "group": "new_area/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 20.2,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "ALAT.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 20.2,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "AUHEUA.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 24.075,
+      "price_anchor_date": "2026-12-28",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "C40.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 148.28,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CAHEUA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 41.305,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CN1.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 748.1,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CSCA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 284.08,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CSEMAS.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 239.34,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CSMIB.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 260.8,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CSNDX.MI",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 1504.25,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CSNDX.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 1504.25,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "CSPXJ.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 217.62,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "D5BI.DE",
+      "group": "paesi/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 8.109,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "D5BI.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 8.109,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "DJE.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 478.5,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "EST.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 47.51,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "EST.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 47.51,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "EXS1.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 218.25,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "FLXI.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 40.26,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "FLXT.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 53.25,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "FLXU.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 68.31,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "FMI.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 127.76,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "HSTE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 4.599,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IAEX.AS",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 114.3,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IAPD.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 28.07,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IBZL.MI",
+      "group": "paesi/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 23.38,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IBZL.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 23.38,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IJPE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 138.57,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IMIB.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 31.355,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "INDO.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 67.28,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IQQ9.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 19.076,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IQQF.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 73.48,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IS3U.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 66.46,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "ISAC.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 110.33,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IUSE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 151.14,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "IWDE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 116.12,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "JRGE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 55.11,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "LAFRI.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 13.658,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "LCCN.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 17.11,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "LEER.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 47.305,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "LGUS.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 28.265,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "LTAM.MI",
+      "group": "new_area/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 17.212,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "LTAM.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 17.212,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "MCHN.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 24.24,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "MEUD.PA",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 327.75,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "NQSE.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 16.06,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "NTSG.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 29.98,
+      "price_anchor_date": "2026-12-28",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "NTSX.MI",
+      "group": "new_area/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 39.585,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "NTSX.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 39.585,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "NTSZ.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 28.31,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "QTOP.MI",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 6.121,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "QTOP.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 6.121,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SAUDI.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 20.98,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SAUS.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 56.49,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SEMA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 52.27,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SJPA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 73.38,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SP1E.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 11.284,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SPXE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 17.876,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SPXJ.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 49.26,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SPY5.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 694.07,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SRSA.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 50.48,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SVE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 22.035,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "SXRU.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 578.4,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "TUR.PA",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 49.085,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "TUR.PA",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 49.085,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "UKE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 22.725,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "VJPE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 71.22,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "VUSA.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 131.66,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WMIB.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 61.51,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WNAS.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 38.295,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WNAS.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 38.295,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WRD.PA",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 44.728,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WRD.PA",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 44.728,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WRTY.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 36.68,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WS5X.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 46.235,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WS5X.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 46.235,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WSPE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 27.51,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WSPE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 27.51,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WSPX.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 42.375,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "WWRD.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 26.175,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XBAS.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 2.149,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XCHA.DE",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 17.478,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XCS3.DE",
+      "group": "paesi/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 12.666,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XCS3.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 12.666,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XCS4.DE",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 24.54,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XCS4.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 24.54,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XDEE.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 12.288,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XESD.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 45.545,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XFVT.DE",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 32.15,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
+      "ticker": "XPQP.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 1.27,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:59:21.826166+01:00",
       "ticker": "XSMI.MI",
       "group": "paesi/all",
       "signal": "WATCH",
