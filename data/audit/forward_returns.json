@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:54:47.674694+00:00",
+  "generated_at": "2026-12-30T17:23:02.734883+00:00",
   "method": "Snapshot price as entry; close-to-close forward returns after 5/20/60 chart sessions; no transaction costs; incomplete horizons excluded.",
   "events": [
     {
@@ -36192,7 +36192,7 @@
       "entry_price": 19.792,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0614,
+        "5": 2.1372,
         "20": null,
         "60": null
       }
@@ -36207,7 +36207,7 @@
       "entry_price": 23.46,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.1117,
+        "5": 3.0691,
         "20": null,
         "60": null
       }
@@ -36237,7 +36237,7 @@
       "entry_price": 40.495,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6423,
+        "5": 2.2595,
         "20": null,
         "60": null
       }
@@ -36267,7 +36267,7 @@
       "entry_price": 276.8,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.4321,
+        "5": 3.0997,
         "20": null,
         "60": null
       }
@@ -36282,7 +36282,7 @@
       "entry_price": 240.61,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.7689,
+        "5": -0.6941,
         "20": null,
         "60": null
       }
@@ -36297,7 +36297,7 @@
       "entry_price": 254.55,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6125,
+        "5": 2.75,
         "20": null,
         "60": null
       }
@@ -36312,7 +36312,7 @@
       "entry_price": 1490.14,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.7113,
+        "5": 0.6348,
         "20": null,
         "60": null
       }
@@ -36327,7 +36327,7 @@
       "entry_price": 210.68,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2182,
+        "5": 3.0805,
         "20": null,
         "60": null
       }
@@ -36372,7 +36372,7 @@
       "entry_price": 45.865,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.6084,
+        "5": 3.216,
         "20": null,
         "60": null
       }
@@ -36387,7 +36387,7 @@
       "entry_price": 45.865,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.6084,
+        "5": 3.216,
         "20": null,
         "60": null
       }
@@ -36417,7 +36417,7 @@
       "entry_price": 40.745,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -1.8284,
+        "5": -1.7671,
         "20": null,
         "60": null
       }
@@ -36432,7 +36432,7 @@
       "entry_price": 54.05,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -1.2951,
+        "5": -2.2757,
         "20": null,
         "60": null
       }
@@ -36462,7 +36462,7 @@
       "entry_price": 125.02,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.5116,
+        "5": 2.5276,
         "20": null,
         "60": null
       }
@@ -36477,7 +36477,7 @@
       "entry_price": 4.747,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -2.7491,
+        "5": -3.1072,
         "20": null,
         "60": null
       }
@@ -36507,7 +36507,7 @@
       "entry_price": 27.31,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2955,
+        "5": 3.2772,
         "20": null,
         "60": null
       }
@@ -36522,7 +36522,7 @@
       "entry_price": 22.96,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8293,
+        "5": 2.0035,
         "20": null,
         "60": null
       }
@@ -36537,7 +36537,7 @@
       "entry_price": 136.81,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5496,
+        "5": 1.3961,
         "20": null,
         "60": null
       }
@@ -36552,7 +36552,7 @@
       "entry_price": 30.575,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6329,
+        "5": 2.731,
         "20": null,
         "60": null
       }
@@ -36627,7 +36627,7 @@
       "entry_price": 108.81,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.3969,
+        "5": 1.3694,
         "20": null,
         "60": null
       }
@@ -36642,7 +36642,7 @@
       "entry_price": 149.92,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.7204,
+        "5": 0.3068,
         "20": null,
         "60": null
       }
@@ -36657,7 +36657,7 @@
       "entry_price": 114.72,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.9414,
+        "5": 0.7497,
         "20": null,
         "60": null
       }
@@ -36672,7 +36672,7 @@
       "entry_price": 54.53,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.2103,
+        "5": 0.6235,
         "20": null,
         "60": null
       }
@@ -36687,7 +36687,7 @@
       "entry_price": 13.582,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5903,
+        "5": 0.5301,
         "20": null,
         "60": null
       }
@@ -36702,7 +36702,7 @@
       "entry_price": 17.058,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8291,
+        "5": 1.618,
         "20": null,
         "60": null
       }
@@ -36732,7 +36732,7 @@
       "entry_price": 27.875,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8296,
+        "5": 1.0942,
         "20": null,
         "60": null
       }
@@ -36747,7 +36747,7 @@
       "entry_price": 16.918,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.3643,
+        "5": 2.0215,
         "20": null,
         "60": null
       }
@@ -36762,7 +36762,7 @@
       "entry_price": 24.355,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.704,
+        "5": 1.2318,
         "20": null,
         "60": null
       }
@@ -36822,7 +36822,7 @@
       "entry_price": 39.005,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0895,
+        "5": 1.5254,
         "20": null,
         "60": null
       }
@@ -36852,7 +36852,7 @@
       "entry_price": 6.051,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.256,
+        "5": 0.3966,
         "20": null,
         "60": null
       }
@@ -36867,7 +36867,7 @@
       "entry_price": 21.125,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.213,
+        "5": -0.3314,
         "20": null,
         "60": null
       }
@@ -36882,7 +36882,7 @@
       "entry_price": 54.7,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2358,
+        "5": 3.1627,
         "20": null,
         "60": null
       }
@@ -36897,7 +36897,7 @@
       "entry_price": 52.31,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.2676,
+        "5": -0.4397,
         "20": null,
         "60": null
       }
@@ -36912,7 +36912,7 @@
       "entry_price": 72.42,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0022,
+        "5": 1.7951,
         "20": null,
         "60": null
       }
@@ -36927,7 +36927,7 @@
       "entry_price": 11.084,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.2555,
+        "5": 1.8044,
         "20": null,
         "60": null
       }
@@ -36942,7 +36942,7 @@
       "entry_price": 17.736,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.733,
+        "5": 0.1804,
         "20": null,
         "60": null
       }
@@ -36957,7 +36957,7 @@
       "entry_price": 47.785,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.1495,
+        "5": 2.9926,
         "20": null,
         "60": null
       }
@@ -36972,7 +36972,7 @@
       "entry_price": 684.3,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.6908,
+        "5": 1.1311,
         "20": null,
         "60": null
       }
@@ -36987,7 +36987,7 @@
       "entry_price": 50.16,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.1762,
+        "5": 0.0797,
         "20": null,
         "60": null
       }
@@ -37002,7 +37002,7 @@
       "entry_price": 21.63,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.3116,
+        "5": 1.8724,
         "20": null,
         "60": null
       }
@@ -37062,7 +37062,7 @@
       "entry_price": 22.27,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.2003,
+        "5": 2.1329,
         "20": null,
         "60": null
       }
@@ -37077,7 +37077,7 @@
       "entry_price": 70.09,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.441,
+        "5": 1.5266,
         "20": null,
         "60": null
       }
@@ -37092,7 +37092,7 @@
       "entry_price": 129.76,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.6107,
+        "5": 1.2793,
         "20": null,
         "60": null
       }
@@ -37107,7 +37107,7 @@
       "entry_price": 60.04,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6316,
+        "5": 2.5483,
         "20": null,
         "60": null
       }
@@ -37167,7 +37167,7 @@
       "entry_price": 35.945,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.6677,
+        "5": -0.626,
         "20": null,
         "60": null
       }
@@ -37182,7 +37182,7 @@
       "entry_price": 45.295,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.4616,
+        "5": 2.4175,
         "20": null,
         "60": null
       }
@@ -37197,7 +37197,7 @@
       "entry_price": 45.295,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.4616,
+        "5": 2.4175,
         "20": null,
         "60": null
       }
@@ -37212,7 +37212,7 @@
       "entry_price": 26.59,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": null,
+        "5": 2.8206,
         "20": null,
         "60": null
       }
@@ -37227,7 +37227,7 @@
       "entry_price": 26.59,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": null,
+        "5": 2.8206,
         "20": null,
         "60": null
       }
@@ -37242,7 +37242,7 @@
       "entry_price": 41.835,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5657,
+        "5": 1.2549,
         "20": null,
         "60": null
       }
@@ -37257,7 +37257,7 @@
       "entry_price": 25.785,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0555,
+        "5": 1.7452,
         "20": null,
         "60": null
       }
@@ -37407,7 +37407,7 @@
       "entry_price": 19.792,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0614,
+        "5": 2.1372,
         "20": null,
         "60": null
       }
@@ -37422,7 +37422,7 @@
       "entry_price": 23.46,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.1117,
+        "5": 3.0691,
         "20": null,
         "60": null
       }
@@ -37452,7 +37452,7 @@
       "entry_price": 40.495,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6423,
+        "5": 2.2595,
         "20": null,
         "60": null
       }
@@ -37482,7 +37482,7 @@
       "entry_price": 276.8,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.4321,
+        "5": 3.0997,
         "20": null,
         "60": null
       }
@@ -37497,7 +37497,7 @@
       "entry_price": 240.61,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.7689,
+        "5": -0.6941,
         "20": null,
         "60": null
       }
@@ -37512,7 +37512,7 @@
       "entry_price": 254.55,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6125,
+        "5": 2.75,
         "20": null,
         "60": null
       }
@@ -37527,7 +37527,7 @@
       "entry_price": 1490.14,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.7113,
+        "5": 0.6348,
         "20": null,
         "60": null
       }
@@ -37542,7 +37542,7 @@
       "entry_price": 210.68,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2182,
+        "5": 3.0805,
         "20": null,
         "60": null
       }
@@ -37587,7 +37587,7 @@
       "entry_price": 45.865,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.6084,
+        "5": 3.216,
         "20": null,
         "60": null
       }
@@ -37602,7 +37602,7 @@
       "entry_price": 45.865,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.6084,
+        "5": 3.216,
         "20": null,
         "60": null
       }
@@ -37632,7 +37632,7 @@
       "entry_price": 40.745,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -1.8284,
+        "5": -1.7671,
         "20": null,
         "60": null
       }
@@ -37647,7 +37647,7 @@
       "entry_price": 54.05,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -1.2951,
+        "5": -2.2757,
         "20": null,
         "60": null
       }
@@ -37677,7 +37677,7 @@
       "entry_price": 125.02,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.5116,
+        "5": 2.5276,
         "20": null,
         "60": null
       }
@@ -37692,7 +37692,7 @@
       "entry_price": 4.747,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -2.7491,
+        "5": -3.1072,
         "20": null,
         "60": null
       }
@@ -37722,7 +37722,7 @@
       "entry_price": 27.31,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2955,
+        "5": 3.2772,
         "20": null,
         "60": null
       }
@@ -37737,7 +37737,7 @@
       "entry_price": 22.96,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8293,
+        "5": 2.0035,
         "20": null,
         "60": null
       }
@@ -37752,7 +37752,7 @@
       "entry_price": 136.81,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5496,
+        "5": 1.3961,
         "20": null,
         "60": null
       }
@@ -37767,7 +37767,7 @@
       "entry_price": 30.575,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6329,
+        "5": 2.731,
         "20": null,
         "60": null
       }
@@ -37842,7 +37842,7 @@
       "entry_price": 108.81,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.3969,
+        "5": 1.3694,
         "20": null,
         "60": null
       }
@@ -37857,7 +37857,7 @@
       "entry_price": 149.92,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.7204,
+        "5": 0.3068,
         "20": null,
         "60": null
       }
@@ -37872,7 +37872,7 @@
       "entry_price": 114.72,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.9414,
+        "5": 0.7497,
         "20": null,
         "60": null
       }
@@ -37887,7 +37887,7 @@
       "entry_price": 54.53,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.2103,
+        "5": 0.6235,
         "20": null,
         "60": null
       }
@@ -37902,7 +37902,7 @@
       "entry_price": 13.582,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5903,
+        "5": 0.5301,
         "20": null,
         "60": null
       }
@@ -37917,7 +37917,7 @@
       "entry_price": 17.058,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8291,
+        "5": 1.618,
         "20": null,
         "60": null
       }
@@ -37947,7 +37947,7 @@
       "entry_price": 27.875,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8296,
+        "5": 1.0942,
         "20": null,
         "60": null
       }
@@ -37962,7 +37962,7 @@
       "entry_price": 16.918,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.3643,
+        "5": 2.0215,
         "20": null,
         "60": null
       }
@@ -37977,7 +37977,7 @@
       "entry_price": 24.355,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.704,
+        "5": 1.2318,
         "20": null,
         "60": null
       }
@@ -38037,7 +38037,7 @@
       "entry_price": 39.005,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0895,
+        "5": 1.5254,
         "20": null,
         "60": null
       }
@@ -38067,7 +38067,7 @@
       "entry_price": 6.051,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.256,
+        "5": 0.3966,
         "20": null,
         "60": null
       }
@@ -38082,7 +38082,7 @@
       "entry_price": 21.125,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.213,
+        "5": -0.3314,
         "20": null,
         "60": null
       }
@@ -38097,7 +38097,7 @@
       "entry_price": 54.7,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2358,
+        "5": 3.1627,
         "20": null,
         "60": null
       }
@@ -38112,7 +38112,7 @@
       "entry_price": 52.31,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.2676,
+        "5": -0.4397,
         "20": null,
         "60": null
       }
@@ -38127,7 +38127,7 @@
       "entry_price": 72.42,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0022,
+        "5": 1.7951,
         "20": null,
         "60": null
       }
@@ -38142,7 +38142,7 @@
       "entry_price": 11.084,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.2555,
+        "5": 1.8044,
         "20": null,
         "60": null
       }
@@ -38157,7 +38157,7 @@
       "entry_price": 17.736,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.733,
+        "5": 0.1804,
         "20": null,
         "60": null
       }
@@ -38172,7 +38172,7 @@
       "entry_price": 47.785,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.1495,
+        "5": 2.9926,
         "20": null,
         "60": null
       }
@@ -38187,7 +38187,7 @@
       "entry_price": 684.3,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.6908,
+        "5": 1.1311,
         "20": null,
         "60": null
       }
@@ -38202,7 +38202,7 @@
       "entry_price": 50.16,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.1762,
+        "5": 0.0797,
         "20": null,
         "60": null
       }
@@ -38217,7 +38217,7 @@
       "entry_price": 21.63,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.3116,
+        "5": 1.8724,
         "20": null,
         "60": null
       }
@@ -38277,7 +38277,7 @@
       "entry_price": 22.27,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.2003,
+        "5": 2.1329,
         "20": null,
         "60": null
       }
@@ -38292,7 +38292,7 @@
       "entry_price": 70.09,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.441,
+        "5": 1.5266,
         "20": null,
         "60": null
       }
@@ -38307,7 +38307,7 @@
       "entry_price": 129.76,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.6107,
+        "5": 1.2793,
         "20": null,
         "60": null
       }
@@ -38322,7 +38322,7 @@
       "entry_price": 60.04,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6316,
+        "5": 2.5483,
         "20": null,
         "60": null
       }
@@ -38382,7 +38382,7 @@
       "entry_price": 35.945,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.6677,
+        "5": -0.626,
         "20": null,
         "60": null
       }
@@ -38397,7 +38397,7 @@
       "entry_price": 45.295,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.4616,
+        "5": 2.4175,
         "20": null,
         "60": null
       }
@@ -38412,7 +38412,7 @@
       "entry_price": 45.295,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.4616,
+        "5": 2.4175,
         "20": null,
         "60": null
       }
@@ -38427,7 +38427,7 @@
       "entry_price": 26.59,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": null,
+        "5": 2.8206,
         "20": null,
         "60": null
       }
@@ -38442,7 +38442,7 @@
       "entry_price": 26.59,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": null,
+        "5": 2.8206,
         "20": null,
         "60": null
       }
@@ -38457,7 +38457,7 @@
       "entry_price": 41.835,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5657,
+        "5": 1.2549,
         "20": null,
         "60": null
       }
@@ -38472,7 +38472,7 @@
       "entry_price": 25.785,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0555,
+        "5": 1.7452,
         "20": null,
         "60": null
       }
@@ -38622,7 +38622,7 @@
       "entry_price": 19.792,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0614,
+        "5": 2.1372,
         "20": null,
         "60": null
       }
@@ -38637,7 +38637,7 @@
       "entry_price": 23.46,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.1117,
+        "5": 3.0691,
         "20": null,
         "60": null
       }
@@ -38667,7 +38667,7 @@
       "entry_price": 40.495,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6423,
+        "5": 2.2595,
         "20": null,
         "60": null
       }
@@ -38697,7 +38697,7 @@
       "entry_price": 276.8,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.4321,
+        "5": 3.0997,
         "20": null,
         "60": null
       }
@@ -38712,7 +38712,7 @@
       "entry_price": 240.61,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.7689,
+        "5": -0.6941,
         "20": null,
         "60": null
       }
@@ -38727,7 +38727,7 @@
       "entry_price": 254.55,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6125,
+        "5": 2.75,
         "20": null,
         "60": null
       }
@@ -38742,7 +38742,7 @@
       "entry_price": 1490.14,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.7113,
+        "5": 0.6348,
         "20": null,
         "60": null
       }
@@ -38757,7 +38757,7 @@
       "entry_price": 210.68,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2182,
+        "5": 3.0805,
         "20": null,
         "60": null
       }
@@ -38802,7 +38802,7 @@
       "entry_price": 45.865,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.6084,
+        "5": 3.216,
         "20": null,
         "60": null
       }
@@ -38817,7 +38817,7 @@
       "entry_price": 45.865,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.6084,
+        "5": 3.216,
         "20": null,
         "60": null
       }
@@ -38847,7 +38847,7 @@
       "entry_price": 40.745,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -1.8284,
+        "5": -1.7671,
         "20": null,
         "60": null
       }
@@ -38862,7 +38862,7 @@
       "entry_price": 54.05,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -1.2951,
+        "5": -2.2757,
         "20": null,
         "60": null
       }
@@ -38892,7 +38892,7 @@
       "entry_price": 125.02,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.5116,
+        "5": 2.5276,
         "20": null,
         "60": null
       }
@@ -38907,7 +38907,7 @@
       "entry_price": 4.747,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -2.7491,
+        "5": -3.1072,
         "20": null,
         "60": null
       }
@@ -38937,7 +38937,7 @@
       "entry_price": 27.31,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2955,
+        "5": 3.2772,
         "20": null,
         "60": null
       }
@@ -38952,7 +38952,7 @@
       "entry_price": 22.96,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8293,
+        "5": 2.0035,
         "20": null,
         "60": null
       }
@@ -38967,7 +38967,7 @@
       "entry_price": 136.81,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5496,
+        "5": 1.3961,
         "20": null,
         "60": null
       }
@@ -38982,7 +38982,7 @@
       "entry_price": 30.575,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6329,
+        "5": 2.731,
         "20": null,
         "60": null
       }
@@ -39057,7 +39057,7 @@
       "entry_price": 108.81,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.3969,
+        "5": 1.3694,
         "20": null,
         "60": null
       }
@@ -39072,7 +39072,7 @@
       "entry_price": 149.92,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.7204,
+        "5": 0.3068,
         "20": null,
         "60": null
       }
@@ -39087,7 +39087,7 @@
       "entry_price": 114.72,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.9414,
+        "5": 0.7497,
         "20": null,
         "60": null
       }
@@ -39102,7 +39102,7 @@
       "entry_price": 54.53,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.2103,
+        "5": 0.6235,
         "20": null,
         "60": null
       }
@@ -39117,7 +39117,7 @@
       "entry_price": 13.582,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5903,
+        "5": 0.5301,
         "20": null,
         "60": null
       }
@@ -39132,7 +39132,7 @@
       "entry_price": 17.058,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8291,
+        "5": 1.618,
         "20": null,
         "60": null
       }
@@ -39162,7 +39162,7 @@
       "entry_price": 27.875,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.8296,
+        "5": 1.0942,
         "20": null,
         "60": null
       }
@@ -39177,7 +39177,7 @@
       "entry_price": 16.918,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.3643,
+        "5": 2.0215,
         "20": null,
         "60": null
       }
@@ -39192,7 +39192,7 @@
       "entry_price": 24.355,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.704,
+        "5": 1.2318,
         "20": null,
         "60": null
       }
@@ -39252,7 +39252,7 @@
       "entry_price": 39.005,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0895,
+        "5": 1.5254,
         "20": null,
         "60": null
       }
@@ -39282,7 +39282,7 @@
       "entry_price": 6.051,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.256,
+        "5": 0.3966,
         "20": null,
         "60": null
       }
@@ -39297,7 +39297,7 @@
       "entry_price": 21.125,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.213,
+        "5": -0.3314,
         "20": null,
         "60": null
       }
@@ -39312,7 +39312,7 @@
       "entry_price": 54.7,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.2358,
+        "5": 3.1627,
         "20": null,
         "60": null
       }
@@ -39327,7 +39327,7 @@
       "entry_price": 52.31,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": -0.2676,
+        "5": -0.4397,
         "20": null,
         "60": null
       }
@@ -39342,7 +39342,7 @@
       "entry_price": 72.42,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0022,
+        "5": 1.7951,
         "20": null,
         "60": null
       }
@@ -39357,7 +39357,7 @@
       "entry_price": 11.084,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.2555,
+        "5": 1.8044,
         "20": null,
         "60": null
       }
@@ -39372,7 +39372,7 @@
       "entry_price": 17.736,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.733,
+        "5": 0.1804,
         "20": null,
         "60": null
       }
@@ -39387,7 +39387,7 @@
       "entry_price": 47.785,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 3.1495,
+        "5": 2.9926,
         "20": null,
         "60": null
       }
@@ -39402,7 +39402,7 @@
       "entry_price": 684.3,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.6908,
+        "5": 1.1311,
         "20": null,
         "60": null
       }
@@ -39417,7 +39417,7 @@
       "entry_price": 50.16,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.1762,
+        "5": 0.0797,
         "20": null,
         "60": null
       }
@@ -39432,7 +39432,7 @@
       "entry_price": 21.63,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.3116,
+        "5": 1.8724,
         "20": null,
         "60": null
       }
@@ -39492,7 +39492,7 @@
       "entry_price": 22.27,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.2003,
+        "5": 2.1329,
         "20": null,
         "60": null
       }
@@ -39507,7 +39507,7 @@
       "entry_price": 70.09,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.441,
+        "5": 1.5266,
         "20": null,
         "60": null
       }
@@ -39522,7 +39522,7 @@
       "entry_price": 129.76,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.6107,
+        "5": 1.2793,
         "20": null,
         "60": null
       }
@@ -39537,7 +39537,7 @@
       "entry_price": 60.04,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.6316,
+        "5": 2.5483,
         "20": null,
         "60": null
       }
@@ -39597,7 +39597,7 @@
       "entry_price": 35.945,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 0.6677,
+        "5": -0.626,
         "20": null,
         "60": null
       }
@@ -39612,7 +39612,7 @@
       "entry_price": 45.295,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.4616,
+        "5": 2.4175,
         "20": null,
         "60": null
       }
@@ -39627,7 +39627,7 @@
       "entry_price": 45.295,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.4616,
+        "5": 2.4175,
         "20": null,
         "60": null
       }
@@ -39642,7 +39642,7 @@
       "entry_price": 26.59,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": null,
+        "5": 2.8206,
         "20": null,
         "60": null
       }
@@ -39657,7 +39657,7 @@
       "entry_price": 26.59,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": null,
+        "5": 2.8206,
         "20": null,
         "60": null
       }
@@ -39672,7 +39672,7 @@
       "entry_price": 41.835,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 1.5657,
+        "5": 1.2549,
         "20": null,
         "60": null
       }
@@ -39687,7 +39687,7 @@
       "entry_price": 25.785,
       "price_anchor_date": "2026-12-21",
       "forward_return_pct": {
-        "5": 2.0555,
+        "5": 1.7452,
         "20": null,
         "60": null
       }
@@ -39867,7 +39867,7 @@
       "entry_price": 143.18,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 3.6458,
+        "5": 3.6597,
         "20": null,
         "60": null
       }
@@ -39897,7 +39897,7 @@
       "entry_price": 718.6,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 4.5088,
+        "5": 4.4392,
         "20": null,
         "60": null
       }
@@ -40002,7 +40002,7 @@
       "entry_price": 460.95,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 4.1653,
+        "5": 3.7314,
         "20": null,
         "60": null
       }
@@ -40137,7 +40137,7 @@
       "entry_price": 109.98,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 4.0007,
+        "5": 4.0917,
         "20": null,
         "60": null
       }
@@ -40212,7 +40212,7 @@
       "entry_price": 64.19,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 5.8265,
+        "5": 5.7018,
         "20": null,
         "60": null
       }
@@ -40422,7 +40422,7 @@
       "entry_price": 315.35,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 4.0907,
+        "5": 4.1224,
         "20": null,
         "60": null
       }
@@ -40677,7 +40677,7 @@
       "entry_price": 45.425,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 8.3985,
+        "5": 7.2867,
         "20": null,
         "60": null
       }
@@ -40782,7 +40782,7 @@
       "entry_price": 43.018,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 4.1425,
+        "5": 3.8867,
         "20": null,
         "60": null
       }
@@ -41067,7 +41067,7 @@
       "entry_price": 146.28,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.4493,
+        "5": 1.4629,
         "20": null,
         "60": null
       }
@@ -41097,7 +41097,7 @@
       "entry_price": 733.6,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.3719,
+        "5": 2.3037,
         "20": null,
         "60": null
       }
@@ -41202,7 +41202,7 @@
       "entry_price": 471.3,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.8778,
+        "5": 1.4534,
         "20": null,
         "60": null
       }
@@ -41337,7 +41337,7 @@
       "entry_price": 112.54,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.635,
+        "5": 1.7238,
         "20": null,
         "60": null
       }
@@ -41412,7 +41412,7 @@
       "entry_price": 66.51,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.135,
+        "5": 2.0147,
         "20": null,
         "60": null
       }
@@ -41622,7 +41622,7 @@
       "entry_price": 322.85,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.6726,
+        "5": 1.7036,
         "20": null,
         "60": null
       }
@@ -41877,7 +41877,7 @@
       "entry_price": 46.205,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 6.5686,
+        "5": 5.4756,
         "20": null,
         "60": null
       }
@@ -41982,7 +41982,7 @@
       "entry_price": 43.873,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.1129,
+        "5": 1.8622,
         "20": null,
         "60": null
       }
@@ -42267,7 +42267,7 @@
       "entry_price": 146.28,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.4493,
+        "5": 1.4629,
         "20": null,
         "60": null
       }
@@ -42297,7 +42297,7 @@
       "entry_price": 735.7,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.0797,
+        "5": 2.0117,
         "20": null,
         "60": null
       }
@@ -42402,7 +42402,7 @@
       "entry_price": 469.75,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.2139,
+        "5": 1.7882,
         "20": null,
         "60": null
       }
@@ -42537,7 +42537,7 @@
       "entry_price": 112.48,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.6892,
+        "5": 1.7781,
         "20": null,
         "60": null
       }
@@ -42612,7 +42612,7 @@
       "entry_price": 66.66,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.9052,
+        "5": 1.7852,
         "20": null,
         "60": null
       }
@@ -42822,7 +42822,7 @@
       "entry_price": 321.85,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.9885,
+        "5": 2.0196,
         "20": null,
         "60": null
       }
@@ -43077,7 +43077,7 @@
       "entry_price": 46.3,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 6.3499,
+        "5": 5.2592,
         "20": null,
         "60": null
       }
@@ -43182,7 +43182,7 @@
       "entry_price": 43.914,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.0176,
+        "5": 1.7671,
         "20": null,
         "60": null
       }
@@ -43467,7 +43467,7 @@
       "entry_price": 146.28,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.4493,
+        "5": 1.4629,
         "20": null,
         "60": null
       }
@@ -43497,7 +43497,7 @@
       "entry_price": 735.7,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.0797,
+        "5": 2.0117,
         "20": null,
         "60": null
       }
@@ -43602,7 +43602,7 @@
       "entry_price": 469.75,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.2139,
+        "5": 1.7882,
         "20": null,
         "60": null
       }
@@ -43737,7 +43737,7 @@
       "entry_price": 112.48,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.6892,
+        "5": 1.7781,
         "20": null,
         "60": null
       }
@@ -43812,7 +43812,7 @@
       "entry_price": 66.66,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.9052,
+        "5": 1.7852,
         "20": null,
         "60": null
       }
@@ -44022,7 +44022,7 @@
       "entry_price": 321.85,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.9885,
+        "5": 2.0196,
         "20": null,
         "60": null
       }
@@ -44277,7 +44277,7 @@
       "entry_price": 46.3,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 6.3499,
+        "5": 5.2592,
         "20": null,
         "60": null
       }
@@ -44382,7 +44382,7 @@
       "entry_price": 43.914,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.0176,
+        "5": 1.7671,
         "20": null,
         "60": null
       }
@@ -44667,7 +44667,7 @@
       "entry_price": 146.28,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.4493,
+        "5": 1.4629,
         "20": null,
         "60": null
       }
@@ -44697,7 +44697,7 @@
       "entry_price": 735.7,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.0797,
+        "5": 2.0117,
         "20": null,
         "60": null
       }
@@ -44802,7 +44802,7 @@
       "entry_price": 469.75,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.2139,
+        "5": 1.7882,
         "20": null,
         "60": null
       }
@@ -44937,7 +44937,7 @@
       "entry_price": 112.48,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.6892,
+        "5": 1.7781,
         "20": null,
         "60": null
       }
@@ -45012,7 +45012,7 @@
       "entry_price": 66.66,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.9052,
+        "5": 1.7852,
         "20": null,
         "60": null
       }
@@ -45222,7 +45222,7 @@
       "entry_price": 321.85,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 1.9885,
+        "5": 2.0196,
         "20": null,
         "60": null
       }
@@ -45477,7 +45477,7 @@
       "entry_price": 46.3,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 6.3499,
+        "5": 5.2592,
         "20": null,
         "60": null
       }
@@ -45582,7 +45582,7 @@
       "entry_price": 43.914,
       "price_anchor_date": "2026-12-22",
       "forward_return_pct": {
-        "5": 2.0176,
+        "5": 1.7671,
         "20": null,
         "60": null
       }
@@ -72430,7 +72430,7 @@
       "signal": "WATCH",
       "observation_type": "first_daily",
       "entry_price": 27.51,
-      "price_anchor_date": "2026-12-29",
+      "price_anchor_date": "2026-12-30",
       "forward_return_pct": {
         "5": null,
         "20": null,
@@ -72445,7 +72445,7 @@
       "signal": "WATCH",
       "observation_type": "first_daily",
       "entry_price": 27.51,
-      "price_anchor_date": "2026-12-29",
+      "price_anchor_date": "2026-12-30",
       "forward_return_pct": {
         "5": null,
         "20": null,
@@ -72661,6 +72661,1416 @@
         "20": null,
         "60": null
       }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "ALAT.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 20.215,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "AUHEUA.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 24.18,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "C40.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 148.42,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CAHEUA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 41.41,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CN1.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 750.5,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CSCA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 285.38,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CSEMAS.MI",
+      "group": "new_area/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 238.94,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CSMIB.MI",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 261.55,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CSMIB.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 261.55,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CSNDX.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 1499.6,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "CSPXJ.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 217.17,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "D5BI.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 8.133,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "DJE.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 478.15,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "EST.MI",
+      "group": "new_area/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 47.34,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "EST.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 47.34,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "EST.MI",
+      "group": "paesi/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 47.34,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "EXS1.DE",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 219.0,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "EXS1.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 219.0,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "FLXI.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 40.025,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "FLXT.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 52.82,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "FLXU.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 68.31,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "FMI.MI",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 128.18,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "FMI.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 128.18,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "HSTE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 4.6,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IAEX.AS",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 114.48,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IAPD.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 28.205,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IBZL.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 23.42,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IJPE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 138.72,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IMIB.MI",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 31.41,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IMIB.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 31.41,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "INDO.PA",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 67.85,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IQQ9.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 19.372,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IQQF.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 74.46,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IS3U.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 66.41,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "ISAC.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 110.3,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IUSE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 150.38,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "IWDE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 115.58,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "JRGE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 54.87,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "LAFRI.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 13.654,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "LCCN.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 17.334,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "LEER.DE",
+      "group": "paesi/all",
+      "signal": "BUY1",
+      "observation_type": "intraday_update",
+      "entry_price": 47.475,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "LEER.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY1",
+      "observation_type": "first_daily",
+      "entry_price": 47.475,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "LGUS.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 28.18,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "LTAM.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 17.26,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "MCHN.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 24.655,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "MEUD.PA",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 328.35,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "NQSE.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 16.092,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "NTSG.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 30.295,
+      "price_anchor_date": "2026-12-29",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "NTSX.MI",
+      "group": "new_area/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 39.6,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "NTSX.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 39.6,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "NTSZ.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 28.315,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "QTOP.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 6.075,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SAUDI.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 21.055,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SAUS.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 56.43,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SEMA.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 52.08,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SJPA.MI",
+      "group": "new_area/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 73.72,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SJPA.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 73.72,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SP1E.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 11.284,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SPXE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 17.768,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SPXJ.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 49.215,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SPY5.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 692.04,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SRSA.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 50.2,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SVE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 22.035,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "SXRU.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 582.0,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "TUR.PA",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 48.735,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "TUR.PA",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 48.735,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "UKE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 22.745,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "VJPE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 71.16,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "VUSA.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 131.42,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WMIB.MI",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 61.57,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WMIB.MI",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 61.57,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WNAS.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 38.16,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WNAS.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 38.16,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WRD.PA",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 44.69,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WRD.PA",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "first_daily",
+      "entry_price": 44.69,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WRTY.MI",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 35.72,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WS5X.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 46.39,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WS5X.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 46.39,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WSPE.MI",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 27.34,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WSPE.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 27.34,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WSPX.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 42.36,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WWRD.MI",
+      "group": "new_area/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 26.235,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "WWRD.MI",
+      "group": "new_area/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 26.235,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XBAS.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 2.145,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XCHA.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 17.758,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XCS3.DE",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 12.7,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XCS3.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "first_daily",
+      "entry_price": 12.7,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XCS4.DE",
+      "group": "paesi/all",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 24.64,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XCS4.DE",
+      "group": "paesi/watchlist",
+      "signal": "BUY2",
+      "observation_type": "intraday_update",
+      "entry_price": 24.64,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XDEE.DE",
+      "group": "new_area/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 12.332,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XESD.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 45.56,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XFVT.DE",
+      "group": "paesi/all",
+      "signal": "SELL",
+      "observation_type": "intraday_update",
+      "entry_price": 32.27,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XPQP.DE",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 1.277,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "generated_at": "2026-12-30T18:22:43.826258+01:00",
+      "ticker": "XSMI.MI",
+      "group": "paesi/all",
+      "signal": "WATCH",
+      "observation_type": "intraday_update",
+      "entry_price": 169.64,
+      "price_anchor_date": "2026-12-30",
+      "forward_return_pct": {
+        "5": null,
+        "20": null,
+        "60": null
+      }
     }
   ],
   "summary_by_signal": {
@@ -72739,9 +74149,9 @@
     "SELL": {
       "first_daily": {
         "5": {
-          "observations": 452,
-          "mean_return_pct": 2.7891,
-          "positive_rate_pct": 88.94
+          "observations": 454,
+          "mean_return_pct": 2.78,
+          "positive_rate_pct": 88.99
         },
         "20": {
           "observations": 0,
@@ -72756,9 +74166,9 @@
       },
       "intraday_update": {
         "5": {
-          "observations": 1477,
-          "mean_return_pct": 3.1235,
-          "positive_rate_pct": 91.74
+          "observations": 1481,
+          "mean_return_pct": 3.1168,
+          "positive_rate_pct": 91.76
         },
         "20": {
           "observations": 0,
@@ -72776,8 +74186,8 @@
       "first_daily": {
         "5": {
           "observations": 185,
-          "mean_return_pct": 0.1631,
-          "positive_rate_pct": 53.51
+          "mean_return_pct": 0.0982,
+          "positive_rate_pct": 52.97
         },
         "20": {
           "observations": 0,
@@ -72793,8 +74203,8 @@
       "intraday_update": {
         "5": {
           "observations": 539,
-          "mean_return_pct": 0.4608,
-          "positive_rate_pct": 59.55
+          "mean_return_pct": 0.4102,
+          "positive_rate_pct": 59.18
         },
         "20": {
           "observations": 0,
